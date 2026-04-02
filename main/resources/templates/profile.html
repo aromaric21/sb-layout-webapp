@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="layout :: head">
+    <title>Profile</title>
+</head>
+<body>
+<!-- Header -->
+<div th:replace="layout :: header"></div>
+
+<!-- Messages -->
+<div th:replace="layout :: messages"></div>
+
+<!-- Contenu spécifique injecté -->
+<div th:fragment="pageContent">
+    <div class="container py-5">
+        <h1 class="text-center mb-4">Mon Profile</h1>
+        <h1>Mon Profile</h1>
+    </div>
+</div>
+
+<!-- Footer -->
+<div th:replace="layout :: footer"></div>
+</body>
+</html>

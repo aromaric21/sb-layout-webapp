@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="layout :: head">
+    <title>About</title>
+</head>
+<body>
+<!-- Header -->
+<div th:replace="layout :: header"></div>
+
+<!-- Messages -->
+<div th:replace="layout :: messages"></div>
+
+<!-- Contenu spécifique -->
+<div th:fragment="pageContent">
+    <div class="container py-5">
+        <h1 class="text-center mb-4">À propos de moi</h1>
+        <p class="lead text-center">
+            Je suis N’guessan, développeur passionné par la création d’applications modernes
+            avec Spring Boot, Java 21 et MySQL. Mon objectif est de construire des solutions
+            robustes et esthétiques qui offrent une excellente expérience utilisateur.
+        </p>
+    </div>
+</div>
+
+<!-- Footer -->
+<div th:replace="layout :: footer"></div>
+</body>
+</html>
